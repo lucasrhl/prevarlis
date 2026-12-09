@@ -1,0 +1,13 @@
+:root {
+    --brand-blue: #0a7fe8;
+    --brand-blue-dark: #0866bb;
+    --brand-navy: #0b1628;
+}
+
+body {
+    color: var(--brand-navy);
+}
+
+a:hover {
+    color: var(--brand-blue);
+}

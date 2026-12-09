@@ -1,5 +1,29 @@
+/* Texte des liens de la barre : couleur de base + survol */
+.navbar {
+    --bs-navbar-hover-color: var(--brand-blue);
+    --bs-navbar-active-color: var(--brand-blue);
+}
+
+/* Entrées des menus déroulants */
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+    color: var(--brand-blue);
+    background-color: transparent;
+}
+
+.navbar .dropdown-item.active {
+    color: var(--brand-blue);
+    background-color: transparent;
+    font-weight: 600;
+}
+
+.navbar .nav-link,
+.navbar .dropdown-item {
+    transition: color 0.15s ease-in-out;
+}
+
 .navbar .nav-link.nav-contact {
-    background-color: #0a7fe8;
+    background-color: var(--brand-blue);
     color: #fff;
     font-weight: 600;
     border-radius: 50rem;
@@ -11,7 +35,7 @@
 .navbar .nav-link.nav-contact:hover,
 .navbar .nav-link.nav-contact:focus,
 .navbar .nav-link.nav-contact.active {
-    background-color: #0866bb;
+    background-color: var(--brand-blue-dark);
     color: #fff;
 }
 
