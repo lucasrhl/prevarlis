@@ -11,3 +11,17 @@ body {
 a:hover {
     color: var(--brand-blue);
 }
+
+.btn-brand {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--brand-blue);
+    --bs-btn-border-color: var(--brand-blue);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--brand-blue-dark);
+    --bs-btn-hover-border-color: var(--brand-blue-dark);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--brand-blue-dark);
+    --bs-btn-active-border-color: var(--brand-blue-dark);
+    --bs-btn-disabled-bg: var(--brand-blue);
+    --bs-btn-disabled-border-color: var(--brand-blue);
+}
