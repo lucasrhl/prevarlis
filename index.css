@@ -1,0 +1,15 @@
+:root {
+    --brand-blue: #0a7fe8;
+    --brand-blue-dark: #0866bb;
+}
+
+.navbar .nav-link.nav-contact {
+    background-color: var(--brand-blue);
+    /* ... */
+}
+
+.navbar .nav-link.nav-contact:hover,
+.navbar .nav-link.nav-contact:focus,
+.navbar .nav-link.nav-contact.active {
+    background-color: var(--brand-blue-dark);
+}

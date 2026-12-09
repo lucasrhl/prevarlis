@@ -23,22 +23,22 @@ export const router = createBrowserRouter([
     children: [
       { index: true, element: <Home /> },
       {
-        path: "finance-new-need",
+        path: "financer-un-nouveau-besoin",
         children: [
-          // /finance-new-need seul redirige vers la première page
-          { index: true, element: <Navigate to="inheritance-financing" replace /> },
-          { path: "inheritance-financing", element: <InheritanceFinancing /> },
-          { path: "lifetime-mortgage-loan", element: <LifetimeMortgageLoan /> },
-          { path: "mortgage-loan", element: <MortgageLoan /> },
-          { path: "redemption-balance", element: <RedemptionBalance /> },
+          // /financer-un-nouveau-besoin seul redirige vers la première page
+          { index: true, element: <Navigate to="financement-d'une-succession" replace /> },
+          { path: "financement-d'une-succession", element: <InheritanceFinancing /> },
+          { path: "pret-viager-hypothecaire", element: <LifetimeMortgageLoan /> },
+          { path: "pret-hypothecaire", element: <MortgageLoan /> },
+          { path: "rachat-de-soulte", element: <RedemptionBalance /> },
         ],
       },
       {
-        path: "credit-consolidation",
+        path: "regroupement-de-credits",
         children: [
-          { index: true, element: <Navigate to="consumption" replace /> },
-          { path: "consumption", element: <Consumption /> },
-          { path: "new-project", element: <NewProject /> },
+          { index: true, element: <Navigate to="credits-a-la-consommation" replace /> },
+          { path: "credits-a-la-consommation", element: <Consumption /> },
+          { path: "nouveau-projet", element: <NewProject /> },
         ],
       },
       { path: "contact", element: <Contact /> },
