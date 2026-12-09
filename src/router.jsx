@@ -1,19 +1,16 @@
 import { createBrowserRouter, Navigate } from "react-router-dom";
 import RootLayout from "./layouts/RootLayout";
-
 import Home from "./pages/Home";
-
 import Consumption from "./pages/CreditConsolidation/Consumption";
 import NewProject from "./pages/CreditConsolidation/NewProject";
-
 import InheritanceFinancing from "./pages/FinanceNewNeed/InheritanceFinancing";
 import LifetimeMortgageLoan from "./pages/FinanceNewNeed/LifetimeMortgageLoan";
 import MortgageLoan from "./pages/FinanceNewNeed/MortgageLoan";
 import RedemptionBalance from "./pages/FinanceNewNeed/RedemptionBalance";
-
 import Contact from "./pages/Contact";
-
 import ErrorPage from "./pages/ErrorPage";
+import LegalNotice from "./pages/LegalNotice";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
 
 export const router = createBrowserRouter([
   {
@@ -42,6 +39,8 @@ export const router = createBrowserRouter([
         ],
       },
       { path: "contact", element: <Contact /> },
+      { path: "mentions-legales", element: <LegalNotice /> },
+      { path: "politique-de-confidentialite", element: <PrivacyPolicy /> },
     ],
   },
 ]);

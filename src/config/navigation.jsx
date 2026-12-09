@@ -20,3 +20,8 @@ export const consolidationLinks = [
     { path: "credits-a-la-consommation", label: "Crédits à la consommation" },
     { path: "nouveau-projet", label: "Financer un nouveau projet" },
 ];
+
+export const legalLinks = [
+    { path: "/mentions-legales", label: "Mentions légales" },
+    { path: "/politique-de-confidentialite", label: "Politique de confidentialité" },
+];
