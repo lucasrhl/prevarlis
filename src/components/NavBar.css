@@ -1,0 +1,24 @@
+.navbar .nav-link.nav-contact {
+    background-color: #0a7fe8;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 50rem;
+    padding: 0.5rem 1.5rem;
+    margin-left: 0.75rem;
+    transition: background-color 0.15s ease-in-out;
+}
+
+.navbar .nav-link.nav-contact:hover,
+.navbar .nav-link.nav-contact:focus,
+.navbar .nav-link.nav-contact.active {
+    background-color: #0866bb;
+    color: #fff;
+}
+
+/* Sur mobile (menu replié) : bouton pleine largeur, sans marge à gauche */
+@media (max-width: 991.98px) {
+    .navbar .nav-link.nav-contact {
+        margin: 0.5rem 0;
+        text-align: center;
+    }
+}

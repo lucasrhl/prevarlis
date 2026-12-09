@@ -1,3 +1,3 @@
 export default function RedemptionBalance() {
-  return <h1>RedemptionBalance</h1>;
+  return <h1>Rachat de soulte</h1>;
 }

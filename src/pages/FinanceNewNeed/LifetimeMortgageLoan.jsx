@@ -1,3 +1,3 @@
 export default function LifetimeMortgageLoan() {
-  return <h1>LifetimeMortgageLoan</h1>;
+  return <h1>Prêt viager hypothécaire</h1>;
 }

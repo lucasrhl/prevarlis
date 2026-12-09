@@ -1,3 +1,3 @@
 export default function InheritanceFinancing() {
-  return <h1>InheritanceFinancing</h1>;
+  return <h1>Financement d'une succession</h1>;
 }

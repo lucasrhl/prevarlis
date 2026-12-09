@@ -1,3 +1,3 @@
 export default function Consumption() {
-  return <h1>Consumption</h1>;
+  return <h1>Crédits à la consommation</h1>;
 }

@@ -33,6 +33,14 @@ export const router = createBrowserRouter([
           { path: "redemption-balance", element: <RedemptionBalance /> },
         ],
       },
+      {
+        path: "credit-consolidation",
+        children: [
+          { index: true, element: <Navigate to="consumption" replace /> },
+          { path: "consumption", element: <Consumption /> },
+          { path: "new-project", element: <NewProject /> },
+        ],
+      },
       { path: "contact", element: <Contact /> },
     ],
   },
