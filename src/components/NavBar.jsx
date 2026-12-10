@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { Container, Nav, Navbar, NavDropdown } from "react-bootstrap";
 import logo from "../assets/logo-prevarlis.png";
@@ -10,9 +11,36 @@ import {
   consolidationLinks,
 } from "../config/navigation";
 
+// Ouverture au survol uniquement sur grand écran avec une souris.
+// Sur mobile et tablette (tactile), le menu s'ouvre au clic.
+const HOVER_QUERY = "(min-width: 992px) and (hover: hover)";
+const canHover = () => window.matchMedia(HOVER_QUERY).matches;
+
 function Dropdown({ id, title, base, links, pathname }) {
+    const [show, setShow] = useState(false);
+
+    function handleToggle(nextShow, meta) {
+        // Avec la souris, le menu s'ouvre au survol.
+        if (canHover()) {
+            const event = meta.originalEvent;
+            const mouseClick = meta.source === "click" && event?.detail > 0;
+            const clickOnTitle =
+                meta.source === "rootClose" && event?.type === "click" && event.target?.closest?.(`#${id}`);
+            if (mouseClick || clickOnTitle) return;
+        }
+        setShow(nextShow);
+    }
+
     return (
-        <NavDropdown title={title} id={id} active={pathname.startsWith(base)}>
+        <NavDropdown
+            title={title}
+            id={id}
+            active={pathname.startsWith(base)}
+            show={show}
+            onToggle={handleToggle}
+            onMouseEnter={() => canHover() && setShow(true)}
+            onMouseLeave={() => canHover() && setShow(false)}
+        >
             {links.map(({ path, label }) => (
                 <NavDropdown.Item key={path} as={NavLink} to={`${base}/${path}`}>
                     {label}
@@ -29,7 +57,7 @@ export default function NavBar() {
         <Navbar expand="lg" bg="white" className="shadow-sm" collapseOnSelect>
             <Container>
                 <Navbar.Brand as={NavLink} to="/">
-                    <img src={logo} alt={labels.brand} height="40" />
+                    <img src={logo} alt={labels.brand} className="navbar-logo" />
                 </Navbar.Brand>
 
                 <Navbar.Toggle aria-controls="main-navbar" />

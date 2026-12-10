@@ -1,14 +1,94 @@
-/* Texte des liens de la barre : couleur de base + survol */
+/* ---------- Barre : épaisseur, taille du texte, couleurs ---------- */
 .navbar {
+    --bs-navbar-padding-y: 1rem;
+    --bs-navbar-nav-link-padding-x: 0.75rem;
     --bs-navbar-hover-color: var(--brand-blue);
     --bs-navbar-active-color: var(--brand-blue);
+    font-size: 1.1rem;
 }
 
-/* Entrées des menus déroulants */
+.navbar .nav-link {
+    font-weight: 500;
+    white-space: nowrap;
+    transition: color 0.15s ease-in-out;
+}
+
+.navbar-logo {
+    height: 52px;
+    width: auto;
+}
+
+/* ---------- Chevron fin des menus déroulants ---------- */
+.navbar .dropdown-toggle::after {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-left: 0.55em;
+    vertical-align: middle;
+    border: 0;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    /* légère surélévation à l'arrivée : l'effet de rebond */
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.navbar .dropdown-toggle.show::after {
+    transform: translateY(2px) rotate(-135deg);
+}
+
+/* ---------- Menu déroulant ---------- */
+/* ---------- Menu déroulant : liseré bleu ---------- */
+.navbar .dropdown-menu {
+    margin-top: 0; /* aucun vide entre le titre et le menu : il ne se ferme pas en route */
+    padding: 0.5rem 0;
+    border: 1px solid rgba(11, 22, 40, 0.1);
+    border-top: 3px solid var(--brand-blue);
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 8px 20px rgba(11, 22, 40, 0.12);
+    font-size: 1rem;
+}
+
+.navbar .dropdown-menu.show {
+    animation: menu-in 0.2s ease-out;
+}
+
+@keyframes menu-in {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Entrées : padding FIXE, le survol ne change que la couleur et la barre */
+.navbar .dropdown-item {
+    position: relative;
+    padding: 0.5rem 1.25rem 0.5rem 1.5rem;
+    transition: color 0.2s ease;
+}
+
+.navbar .dropdown-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 20%;
+    bottom: 20%;
+    width: 3px;
+    border-radius: 2px;
+    background: var(--brand-blue);
+    transform: scaleY(0);
+    transition: transform 0.2s ease;
+}
+
 .navbar .dropdown-item:hover,
 .navbar .dropdown-item:focus {
     color: var(--brand-blue);
     background-color: transparent;
+}
+
+.navbar .dropdown-item:hover::before,
+.navbar .dropdown-item:focus::before,
+.navbar .dropdown-item.active::before {
+    transform: scaleY(1);
 }
 
 .navbar .dropdown-item.active {
@@ -17,17 +97,14 @@
     font-weight: 600;
 }
 
-.navbar .nav-link,
-.navbar .dropdown-item {
-    transition: color 0.15s ease-in-out;
-}
-
+/* ---------- Bouton Contact ---------- */
 .navbar .nav-link.nav-contact {
     background-color: var(--brand-blue);
     color: #fff;
     font-weight: 600;
+    font-size: 1.1rem;
     border-radius: 50rem;
-    padding: 0.5rem 1.5rem;
+    padding: 0.7rem 1.75rem;
     margin-left: 0.75rem;
     transition: background-color 0.2s ease-in-out;
 }
@@ -43,10 +120,35 @@
     animation: halo 0.8s ease-out;
 }
 
-/* Sur mobile (menu replié) : bouton pleine largeur, sans marge à gauche */
+/* ---------- Mobile (menu replié) ---------- */
 @media (max-width: 991.98px) {
+    .navbar-logo {
+        height: 44px;
+    }
+
     .navbar .nav-link.nav-contact {
         margin: 0.5rem 0;
         text-align: center;
+    }
+
+    .navbar .dropdown-menu {
+        box-shadow: none;
+    }
+}
+
+/* ---------- Écrans moyens : tailles réduites pour tenir sur une ligne ---------- */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .navbar {
+        --bs-navbar-nav-link-padding-x: 0.5rem;
+        font-size: 1rem;
+    }
+
+    .navbar-logo {
+        height: 46px;
+    }
+
+    .navbar .nav-link.nav-contact {
+        font-size: 1rem;
+        padding: 0.6rem 1.4rem;
     }
 }
