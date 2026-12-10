@@ -5,6 +5,20 @@
     --bs-navbar-hover-color: var(--brand-blue);
     --bs-navbar-active-color: var(--brand-blue);
     font-size: 1.1rem;
+    background-color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+/* Page défilée : fond translucide + léger flou, le texte reste net */
+.navbar.navbar-scrolled {
+    background-color: rgba(255, 255, 255, 0.9);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+/* Menu mobile ouvert : fond plein pour que les liens restent lisibles */
+.navbar.navbar-scrolled:has(.navbar-collapse.show, .navbar-collapse.collapsing) {
+    background-color: #fff;
 }
 
 .navbar .nav-link {

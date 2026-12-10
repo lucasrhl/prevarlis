@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { Container, Nav, Navbar, NavDropdown } from "react-bootstrap";
 import logo from "../assets/logo-prevarlis.png";
@@ -52,9 +52,18 @@ function Dropdown({ id, title, base, links, pathname }) {
 
 export default function NavBar() {
     const { pathname } = useLocation();
+    const [scrolled, setScrolled] = useState(false);
+
+    // La barre devient translucide dès que la page n'est plus tout en haut
+    useEffect(() => {
+        const onScroll = () => setScrolled(window.scrollY > 10);
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+        return () => window.removeEventListener("scroll", onScroll);
+    }, []);
 
     return (
-        <Navbar expand="lg" bg="white" className="shadow-sm" collapseOnSelect>
+        <Navbar expand="lg" sticky="top" className={`shadow-sm${scrolled ? " navbar-scrolled" : ""}`} collapseOnSelect>
             <Container>
                 <Navbar.Brand as={NavLink} to="/">
                     <img src={logo} alt={labels.brand} className="navbar-logo" />
