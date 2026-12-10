@@ -11,6 +11,8 @@ import {
     legalLinks
 } from "../config/navigation";
 
+const YEAR = new Date().getFullYear();
+
 export default function Footer() {
     return (
         <footer className="site-footer">
@@ -58,7 +60,7 @@ export default function Footer() {
                 <hr className="footer-divider" />
 
                 <p className="footer-copy">
-                    © {new Date().getFullYear()} {labels.brand}. Tous droits réservés.
+                    © {YEAR} {labels.brand}. Tous droits réservés.
                 </p>
             </Container>
         </footer>
