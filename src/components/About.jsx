@@ -32,7 +32,7 @@ export default function About() {
 
         <div className="row g-4 mt-2">
           {strengths.map((item) => (
-            <div className="col-md-4" key={item.title}>
+            <div className="col-lg-4" key={item.title}>
               <div className="about-card h-100">
                 <h3 className="about-card-title">{item.title}</h3>
                 <p className="about-card-text mb-0">{item.text}</p>

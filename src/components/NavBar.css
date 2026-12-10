@@ -38,7 +38,6 @@
     transform: translateY(2px) rotate(-135deg);
 }
 
-/* ---------- Menu déroulant ---------- */
 /* ---------- Menu déroulant : liseré bleu ---------- */
 .navbar .dropdown-menu {
     margin-top: 0; /* aucun vide entre le titre et le menu : il ne se ferme pas en route */
