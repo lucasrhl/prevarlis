@@ -1,0 +1,47 @@
+.about {
+    background-color: #fff;
+}
+
+.about-intro {
+    max-width: 760px;
+}
+
+.about-eyebrow {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brand-blue);
+}
+
+.about-title {
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: var(--brand-navy);
+}
+
+.about-lead {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: rgba(11, 22, 40, 0.8);
+}
+
+.about-card {
+    padding: 1.5rem;
+    border: 1px solid rgba(11, 22, 40, 0.1);
+    border-top: 3px solid var(--brand-blue);
+    border-radius: 0 0 8px 8px;
+}
+
+.about-card-title {
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--brand-navy);
+}
+
+.about-card-text {
+    color: rgba(11, 22, 40, 0.75);
+    line-height: 1.6;
+}
