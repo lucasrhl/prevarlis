@@ -1,6 +1,7 @@
 export default function PrivacyPolicy() {
   return (
     <>
+      <title>Politique de confidentialité | Prevarlis</title>
       <h1>Politique de confidentialité</h1>
 
       <h2 className="h4 mt-4">Responsable du traitement</h2>

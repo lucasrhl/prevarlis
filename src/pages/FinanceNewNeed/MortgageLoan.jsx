@@ -1,3 +1,8 @@
 export default function MortgageLoan() {
-  return <h1>Crédit hypothécaire</h1>;
+  return (
+    <>
+      <title>Prêt hypothécaire : financer un projet avec votre bien | Prevarlis</title>
+      <h1>Prêt hypothécaire</h1>
+    </>
+  );
 }

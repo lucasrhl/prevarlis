@@ -71,12 +71,13 @@ export default function Contact() {
     }
   }
 
-  return (
-    <div className="mx-auto" style={{ maxWidth: 720 }}>
-      <h1>Nous contacter</h1>
-      <p className="text-secondary">
-        Décrivez-nous votre projet, nous vous répondons dans les meilleurs délais.
-      </p>
+  return <>
+      <title>Contact : parlez-nous de votre projet | Prevarlis</title>
+      <div className="mx-auto" style={{ maxWidth: 720 }}>
+        <h1>Nous contacter</h1>
+        <p className="text-secondary">
+          Décrivez-nous votre projet, nous vous répondons dans les meilleurs délais.
+        </p>
 
       {status === "success" && (
         <Alert variant="success">
@@ -250,5 +251,5 @@ export default function Contact() {
         </Row>
       </Form>
     </div>
-  );
+  </>;
 }

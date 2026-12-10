@@ -1,19 +1,19 @@
-export const FINANCE_BASE = "/financer-un-nouveau-besoin";
-export const CONSOLIDATION_BASE = "/regroupement-de-credits";
+export const FINANCE_BASE = "/financer-un-projet";
+export const CONSOLIDATION_BASE = "/regrouper-mes-credits";
 
 export const labels = {
   brand: "Prevarlis",
   home: "Accueil",
   contact: "Nous contacter",
-  financeNewNeed: "Financer un nouveau besoin",
-  creditConsolidation: "Regroupement de crédits",
+  financeNewNeed: "Financer un projet",
+  creditConsolidation: "Regrouper mes crédits",
 };
 
 export const financeLinks = [
     { path: "pret-hypothecaire", label: "Prêt hypothécaire" },
     { path: "pret-viager-hypothecaire", label: "Prêt viager hypothécaire" },
     { path: "rachat-de-soulte", label: "Rachat de soulte" },
-    { path: "financement-d'une-succession", label: "Financement d'une succession" },
+    { path: "financer-une-succession", label: "Financer une succession" },
 ];
 
 export const consolidationLinks = [

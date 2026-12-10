@@ -1,3 +1,8 @@
 export default function LifetimeMortgageLoan() {
-  return <h1>Prêt viager hypothécaire</h1>;
+  return (
+    <>
+      <title>Prêt viager hypothécaire : comment ça marche ? | Prevarlis</title>
+      <h1>Prêt viager hypothécaire</h1>
+    </>
+  );
 }

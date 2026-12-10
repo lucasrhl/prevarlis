@@ -1,3 +1,8 @@
 export default function NewProject() {
-  return <h1>Nouveau projet</h1>;
+  return (
+    <>
+      <title>Nouveau projet : trouver le bon financement | Prevarlis</title>
+      <h1>Nouveau projet</h1>
+    </>
+  );
 }

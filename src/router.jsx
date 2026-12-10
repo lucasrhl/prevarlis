@@ -20,18 +20,18 @@ export const router = createBrowserRouter([
     children: [
       { index: true, element: <Home /> },
       {
-        path: "financer-un-nouveau-besoin",
+        path: "financer-un-projet",
         children: [
-          // /financer-un-nouveau-besoin seul redirige vers la première page
-          { index: true, element: <Navigate to="financement-d'une-succession" replace /> },
-          { path: "financement-d'une-succession", element: <InheritanceFinancing /> },
-          { path: "pret-viager-hypothecaire", element: <LifetimeMortgageLoan /> },
+          // /financer-un-projet seul redirige vers la première page
+          { index: true, element: <Navigate to="financer-une-succession" replace /> },
           { path: "pret-hypothecaire", element: <MortgageLoan /> },
+          { path: "pret-viager-hypothecaire", element: <LifetimeMortgageLoan /> },
           { path: "rachat-de-soulte", element: <RedemptionBalance /> },
+          { path: "financer-une-succession", element: <InheritanceFinancing /> },
         ],
       },
       {
-        path: "regroupement-de-credits",
+        path: "regrouper-mes-credits",
         children: [
           { index: true, element: <Navigate to="credits-a-la-consommation" replace /> },
           { path: "credits-a-la-consommation", element: <Consumption /> },

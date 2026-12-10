@@ -1,6 +1,7 @@
 export default function LegalNotice() {
   return (
     <>
+      <title>Mentions légales | Prevarlis</title>
       <h1>Mentions légales</h1>
 
       <h2 className="h4 mt-4">Éditeur du site</h2>
