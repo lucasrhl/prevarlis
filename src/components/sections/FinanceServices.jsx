@@ -26,7 +26,7 @@ const content = {
 
 export default function FinanceServices() {
   return (
-    <section className="finance section-sides py-5">
+    <section className="finance py-5">
       <Container>
         <div className="finance-intro mx-auto text-center">
           <h2 className="finance-title">Financer votre projet</h2>
@@ -36,7 +36,7 @@ export default function FinanceServices() {
           </p>
         </div>
 
-        <div className="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4 mt-2">
+        <div className="row row-cols-1 row-cols-md-2 row-cols-xxl-4 g-4 mt-2">
           {financeLinks.map(({ path, label }) => {
             const item = content[path];
             if (!item) return null;

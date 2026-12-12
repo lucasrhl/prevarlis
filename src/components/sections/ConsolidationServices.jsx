@@ -21,7 +21,7 @@ const content = {
 
 export default function ConsolidationServices() {
   return (
-    <section className="consolidation section-sides py-5">
+    <section className="consolidation py-5">
       <Container>
         <div className="consolidation-intro mx-auto text-center">
           <h2 className="consolidation-title">Regrouper vos crédits</h2>
