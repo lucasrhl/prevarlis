@@ -1,0 +1,109 @@
+.consolidation {
+    background-color: #f4f8fc;
+}
+
+.consolidation-intro {
+    max-width: 760px;
+}
+
+.consolidation-title {
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: var(--brand-navy);
+}
+
+.consolidation-lead {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: rgba(11, 22, 40, 0.8);
+}
+
+.consolidation-list {
+    display: grid;
+    grid-auto-rows: 1fr; /* toutes les cartes ont la même hauteur */
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.consolidation-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem;
+    background-color: #fff;
+    border: 1px solid rgba(11, 22, 40, 0.1);
+    border-radius: 16px;
+}
+
+.consolidation-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    max-height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.consolidation-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0.5rem 0.5rem 1rem;
+    text-align: center;
+}
+
+.consolidation-body .btn {
+    align-self: center;
+}
+
+/* Écran large : image et texte côte à côte, l'image change de côté à chaque carte */
+@media (min-width: 992px) {
+    .consolidation-card {
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .consolidation-card:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .consolidation-img {
+        flex: 0 0 50%;
+        width: 50%;
+        height: 260px; /* hauteur fixe : l'image ne grandit plus avec la carte */
+        max-height: none;
+        aspect-ratio: auto;
+        align-self: center;
+    }
+
+    .consolidation-body {
+        padding: 1rem 1.5rem 1rem 0;
+    }
+
+    .consolidation-card:nth-child(even) .consolidation-body {
+        padding: 1rem 0 1rem 1.5rem;
+    }
+}
+
+.consolidation-card-title {
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--brand-navy);
+}
+
+.consolidation-card-text {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    color: rgba(11, 22, 40, 0.75);
+}
+
+.consolidation-legal {
+    max-width: 760px;
+    margin: 2rem auto 0;
+    font-size: 0.85rem;
+    text-align: center;
+    color: rgba(11, 22, 40, 0.6);
+}

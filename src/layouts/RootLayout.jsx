@@ -1,6 +1,6 @@
 import { Outlet, useMatch } from "react-router-dom";
-import NavBar from "../components/NavBar";
-import Footer from "../components/Footer";
+import NavBar from "../components/layout/NavBar";
+import Footer from "../components/layout/Footer";
 
 export default function RootLayout() {
   // L'accueil gère lui-même sa largeur (bannière pleine largeur)

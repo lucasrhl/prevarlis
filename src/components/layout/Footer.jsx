@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Container } from "react-bootstrap";
-import logo from "../assets/logo-prevarlis-footer.png";
+import logo from "../../assets/logo-prevarlis-footer.png";
 import "./Footer.css";
 import {
     FINANCE_BASE,
@@ -9,7 +9,7 @@ import {
     financeLinks,
     consolidationLinks,
     legalLinks
-} from "../config/navigation";
+} from "../../config/navigation";
 
 const YEAR = new Date().getFullYear();
 

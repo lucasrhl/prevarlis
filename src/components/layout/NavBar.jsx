@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { Container, Nav, Navbar, NavDropdown } from "react-bootstrap";
-import logo from "../assets/logo-prevarlis.png";
+import logo from "../../assets/logo-prevarlis.png";
 import "./NavBar.css";
 import {
   FINANCE_BASE,
@@ -9,7 +9,7 @@ import {
   labels,
   financeLinks,
   consolidationLinks,
-} from "../config/navigation";
+} from "../../config/navigation";
 
 // Ouverture au survol uniquement sur grand écran avec une souris.
 // Sur mobile et tablette (tactile), le menu s'ouvre au clic.

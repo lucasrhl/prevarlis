@@ -27,6 +27,82 @@ a:hover {
     --bs-btn-disabled-border-color: var(--brand-blue);
 }
 
+/* Bouton avec reflet lumineux + flèche qui glisse (voir ArrowLink.jsx) */
+.btn.btn-shine {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1.5rem; /* ≥ 44 px de haut : assez grand pour le doigt */
+    overflow: hidden;
+}
+
+.btn-shine::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.55),
+        transparent
+    );
+    transform: skewX(-20deg);
+    pointer-events: none;
+}
+
+.btn-arrow {
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.btn-shine:hover::before,
+.btn-shine:focus-visible::before {
+    left: 125%;
+    transition: left 0.7s ease;
+}
+
+.btn-shine:hover .btn-arrow,
+.btn-shine:focus-visible .btn-arrow {
+    transform: translateX(5px);
+}
+
+/* Grande section centrée (moins large que la page) sur une image de fond commune :
+   l'image dépasse de chaque côté du panneau */
+.sides-backdrop {
+    --panel-max: 1120px;
+    overflow: hidden;
+    background-color: #eaf2fb;
+}
+
+.sides-panel {
+    background-color: #fff;
+}
+
+@media (min-width: 1280px) {
+    .sides-backdrop {
+        padding: 4rem 0;
+        background: #eaf2fb url("./assets/backdrop-bars.svg") center / cover no-repeat;
+    }
+
+    .sides-panel {
+        max-width: var(--panel-max);
+        margin: 0 auto;
+        padding: 1rem 2rem;
+        border-radius: 24px;
+        box-shadow: 0 20px 50px rgba(11, 22, 40, 0.1);
+    }
+
+    .sides-panel .container {
+        max-width: none;
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
 /* Halo : une onde se propage autour du bouton au survol */
 @keyframes halo {
     0%   { box-shadow: 0 0 0 0 rgba(var(--brand-blue-rgb), 0.55); }

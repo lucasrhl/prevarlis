@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import posterDesktop from "../assets/banner/banner-poster.jpg";
-import posterMobile from "../assets/banner/banner-poster-mobile.jpg";
-import webmDesktop from "../assets/banner/banner.webm";
-import mp4Desktop from "../assets/banner/banner.mp4";
-import webmMobile from "../assets/banner/banner-mobile.webm";
-import mp4Mobile from "../assets/banner/banner-mobile.mp4";
+import posterDesktop from "../../assets/banner/banner-poster.jpg";
+import posterMobile from "../../assets/banner/banner-poster-mobile.jpg";
+import webmDesktop from "../../assets/banner/banner.webm";
+import mp4Desktop from "../../assets/banner/banner.mp4";
+import webmMobile from "../../assets/banner/banner-mobile.webm";
+import mp4Mobile from "../../assets/banner/banner-mobile.mp4";
 import "./Banner.css";
 
 const MOBILE_QUERY = "(max-width: 767.98px)";
