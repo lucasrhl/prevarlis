@@ -3,6 +3,8 @@ import About from "../components/sections/About";
 import ConsolidationServices from "../components/sections/ConsolidationServices";
 import FinanceServices from "../components/sections/FinanceServices";
 import KeyFigures from "../components/sections/KeyFigures";
+import Faq from "../components/sections/Faq";
+import { homeFaq } from "../data/faq";
 
 export default function Home() {
   return (
@@ -17,6 +19,7 @@ export default function Home() {
         </div>
       </div>
       <KeyFigures />
+      <Faq items={homeFaq} />
     </>
   );
 }

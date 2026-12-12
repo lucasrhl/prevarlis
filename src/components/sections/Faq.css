@@ -1,0 +1,60 @@
+.faq-inner {
+    max-width: 820px;
+}
+
+.faq-title {
+    margin-bottom: 2rem;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 700;
+    color: var(--brand-navy);
+}
+
+.faq-list {
+    --bs-accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%230a7fe8'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+    --bs-accordion-btn-active-icon: var(--bs-accordion-btn-icon);
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(var(--brand-blue-rgb), 0.25);
+}
+
+.faq-list .accordion-item {
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+    border: 1px solid rgba(11, 22, 40, 0.12);
+    border-radius: 12px;
+}
+
+.faq-list .accordion-item:last-child {
+    margin-bottom: 0;
+}
+
+.faq-list .accordion-header {
+    margin: 0;
+}
+
+.faq-list .accordion-button {
+    min-height: 56px;
+    padding: 1rem 1.25rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--brand-navy);
+    background-color: #fff;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.faq-list .accordion-button:not(.collapsed) {
+    color: var(--brand-blue-dark);
+    background-color: #f4f8fc;
+    box-shadow: inset 3px 0 0 var(--brand-blue);
+}
+
+.faq-list .accordion-button:focus-visible {
+    box-shadow: var(--bs-accordion-btn-focus-box-shadow);
+}
+
+.faq-list .accordion-body {
+    padding: 1rem 1.25rem 1.25rem;
+    line-height: 1.7;
+    white-space: pre-line;
+    color: rgba(11, 22, 40, 0.8);
+}
