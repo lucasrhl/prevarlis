@@ -2,6 +2,7 @@ import Banner from "../components/sections/Banner";
 import About from "../components/sections/About";
 import ConsolidationServices from "../components/sections/ConsolidationServices";
 import FinanceServices from "../components/sections/FinanceServices";
+import KeyFigures from "../components/sections/KeyFigures";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
           <FinanceServices />
         </div>
       </div>
+      <KeyFigures />
     </>
   );
 }
